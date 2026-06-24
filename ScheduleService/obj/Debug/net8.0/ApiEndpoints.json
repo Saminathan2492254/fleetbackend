@@ -1,0 +1,164 @@
+[
+  {
+    "ContainingType": "ScheduleService.Controllers.ServiceScheduleController",
+    "Method": "GetSchedules",
+    "RelativePath": "api/ServiceSchedule",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[ScheduleService.Models.ServiceSchedule, ScheduleService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ScheduleService.Controllers.ServiceScheduleController",
+    "Method": "GetSchedule",
+    "RelativePath": "api/ServiceSchedule/{ServiceId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ServiceId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ScheduleService.Models.ServiceSchedule",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ScheduleService.Controllers.ServiceScheduleController",
+    "Method": "GetStatus",
+    "RelativePath": "api/ServiceSchedule/getstatus/{status}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ScheduleService.Models.ServiceSchedule",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ScheduleService.Controllers.ServiceScheduleController",
+    "Method": "InsertSchedule",
+    "RelativePath": "api/ServiceSchedule/insert",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "income",
+        "Type": "ScheduleService.DTOs.ScheduleServiceDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleService.Controllers.ServiceScheduleController",
+    "Method": "UpdateOdometer",
+    "RelativePath": "api/ServiceSchedule/update-odometer/{RegId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "RegId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "Kilometer",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleService.Controllers.ServiceScheduleController",
+    "Method": "UpdateStat",
+    "RelativePath": "api/ServiceSchedule/update-stat/{ServiceId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ServiceId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleService.Controllers.ServiceScheduleController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/ServiceSchedule/update-status/{ServiceId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ServiceId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleService.Controllers.ServiceScheduleController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/ServiceSchedule/update-status/{ServiceId}/{Status}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ServiceId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "Status",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

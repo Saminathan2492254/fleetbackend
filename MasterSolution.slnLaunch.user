@@ -1,0 +1,39 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "UserService\\UserService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ScheduleAssignmentService\\ScheduleAssignmentService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ScheduleService\\ScheduleService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "MasterService\\MasterService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OdometerService\\OdometerService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TechnicianService\\TechnicianService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "VehicleService\\VehicleService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ServiceHistoryService\\ServiceHistoryService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

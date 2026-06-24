@@ -1,0 +1,156 @@
+[
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "GetAll",
+    "RelativePath": "api/ScheduleAssignment",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "GetById",
+    "RelativePath": "api/ScheduleAssignment/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "GetCompletedCount",
+    "RelativePath": "api/ScheduleAssignment/countc/{technicianId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technicianId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "GetInProgressCount",
+    "RelativePath": "api/ScheduleAssignment/countip/{technicianId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technicianId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "GetPendingCount",
+    "RelativePath": "api/ScheduleAssignment/countpend/{technicianId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technicianId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "Create",
+    "RelativePath": "api/ScheduleAssignment/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ScheduleAssignmentService.DTO.CreateAssignmentDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "GetByIds",
+    "RelativePath": "api/ScheduleAssignment/s/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "UpdateStat",
+    "RelativePath": "api/ScheduleAssignment/upd-stat/{ServiceId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ServiceId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/ScheduleAssignment/upd-status/{ServiceId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ServiceId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScheduleAssignmentService.Controllers.ScheduleAssignmentController",
+    "Method": "GetUrgentTasks",
+    "RelativePath": "api/ScheduleAssignment/urgent-tasks/{technicianId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technicianId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
